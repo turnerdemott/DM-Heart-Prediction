@@ -1,6 +1,6 @@
 # Predicting Heart Disease from Clinical and Lifestyle Risk Factors
 
-**Turner DeMott & Iid Maxamuud**
+**Turner DeMott & Iid Maxamuud — Texas Christian University**
 
 A data mining project that predicts whether a patient has heart disease from 13 clinical and lifestyle measurements. It compares three baseline classifiers (Logistic Regression, KNN, Naive Bayes) with four tree-based models (Decision Tree, Random Forest, AdaBoost, XGBoost). Each model goes through its own hyperparameter studies. The project also compares feature-importance measures and analyses errors, decision thresholds and subgroup performance.
 
