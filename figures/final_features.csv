@@ -1,0 +1,13 @@
+Feature,Type,Source
+Age,continuous,raw
+Resting_Blood_Pressure,continuous,raw
+Cholesterol,continuous,raw
+Fasting_Blood_Sugar,binary,raw
+Max_Heart_Rate,continuous,raw
+Exercise_Induced_Angina,binary,raw
+Oldpeak,continuous,raw
+Smoking,binary,raw
+Diabetes,binary,raw
+Obesity,binary,raw
+Risk_Factor_Count,count 0-5,engineered
+CardioLoad_Index,continuous,engineered

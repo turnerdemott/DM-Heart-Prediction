@@ -1,0 +1,5 @@
+Outcome,Actual,P(disease),Risk factors,Age,Oldpeak,Cholesterol,Resting BP,Max HR,CardioLoad
+True positive,1,1.000,1,75,1.00,266,143,144,3.80
+True positive,1,1.000,2,71,0.50,211,165,101,3.48
+True negative,0,0.000,1,70,1.70,201,133,141,2.67
+True negative,0,0.000,1,38,0.00,241,102,126,2.46

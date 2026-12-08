@@ -1,0 +1,8 @@
+,Chosen hyperparameters
+Logistic Regression,"{'class_weight': 'balanced', 'max_iter': 1000}"
+KNN,"{'n_neighbors': 11, 'weights': 'distance'}"
+Naive Bayes,GaussianNB (defaults)
+Decision Tree,"{'criterion': 'entropy', 'max_depth': 12, 'min_samples_leaf': 1}"
+Random Forest,"{'n_estimators': 25, 'criterion': 'entropy', 'max_features': 9, 'max_depth': 12, 'min_samples_leaf': 1}"
+AdaBoost,"{'base_depth': 1, 'learning_rate': 1.0, 'n_estimators': 130}"
+XGBoost,"{'learning_rate': 0.05, 'max_depth': 3, 'subsample': 0.6, 'colsample_bytree': 0.6, 'scale_pos_weight': 1.0, 'reg_lambda': 0.0, 'n_estimators': 2000}"

@@ -1,0 +1,8 @@
+Model,TP,FN (missed),FP (false alarm),TN,Sensitivity (recall),Specificity,False positive rate,False negative rate
+Logistic Regression,9653,1221,5165,33961,0.88771,0.86799,0.13201,0.11229
+KNN,9788,1086,481,38645,0.90013,0.98771,0.01229,0.09987
+Naive Bayes,8063,2811,3140,35986,0.74149,0.91975,0.08025,0.25851
+Decision Tree,10874,0,1,39125,1.0,0.99997,3e-05,0.0
+Random Forest,10874,0,0,39126,1.0,1.0,0.0,0.0
+AdaBoost,10874,0,28,39098,1.0,0.99928,0.00072,0.0
+XGBoost,10874,0,0,39126,1.0,1.0,0.0,0.0
